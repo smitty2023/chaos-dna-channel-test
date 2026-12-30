@@ -1,0 +1,19 @@
+source,test,n,n_pass,prop_ok,uniformity_p,unif_ok
+A1-S2,Binary Matrix Rank,100,97,True,0.6371,True
+A1-S2,Maurer's Universal,100,99,True,0.8165,True
+A1-S2,Linear Complexity,100,98,True,0.3041,True
+A1-S3,Binary Matrix Rank,100,99,True,0.2897,True
+A1-S3,Maurer's Universal,100,99,True,0.3505,True
+A1-S3,Linear Complexity,100,100,True,0.4944,True
+AES-CTR,Binary Matrix Rank,100,99,True,0.5544,True
+AES-CTR,Maurer's Universal,100,97,True,0.2622,True
+AES-CTR,Linear Complexity,100,98,True,0.6579,True
+KEYLESS,Binary Matrix Rank,100,93,False,0.8343,True
+KEYLESS,Maurer's Universal,100,98,True,0.6787,True
+KEYLESS,Linear Complexity,100,97,True,0.3041,True
+PLAINTEXT,Binary Matrix Rank,100,1,False,0.0,False
+PLAINTEXT,Maurer's Universal,100,0,False,0.0,False
+PLAINTEXT,Linear Complexity,100,57,False,0.0,False
+urandom,Binary Matrix Rank,100,100,True,0.8343,True
+urandom,Maurer's Universal,100,99,True,0.9558,True
+urandom,Linear Complexity,100,100,True,0.5544,True

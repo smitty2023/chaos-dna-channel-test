@@ -1,0 +1,96 @@
+pipeline,fault,check,flag,statistic,threshold,detail
+A0-S1,none,C1,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+A0-S1,none,C2,False,1.4488449791393009e-15,relative diff <= 0.01,largest drift in uaci_b0
+A0-S1,none,C3,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+A0-S1,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A0-S2,none,C1,True,5.3563229998228765,"[0.2, 5.0] x theoretical SD",observed SD 0.1005 vs theoretical 0.0188 (n=60)
+A0-S2,none,C2,False,1.4257325962336861e-16,relative diff <= 0.01,largest drift in npcr_b0
+A0-S2,none,C3,True,0.0,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.99, worst plane 6 pass 0.01, downward dependency 0.000"
+A0-S2,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A0-S3,none,C1,False,1.0784974662877715,"[0.2, 5.0] x theoretical SD",observed SD 0.0202 vs theoretical 0.0188 (n=60)
+A0-S3,none,C2,False,1.4265811821874508e-16,relative diff <= 0.01,largest drift in npcr_b0
+A0-S3,none,C3,False,0.5000181361172188,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.94, worst plane 0 pass 0.94, downward dependency 0.500"
+A0-S3,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A0H-S1,none,C1,False,1.0692222871473285,"[0.2, 5.0] x theoretical SD",observed SD 0.0201 vs theoretical 0.0188 (n=60)
+A0H-S1,none,C2,False,0.0,relative diff <= 0.01,largest drift in None
+A0H-S1,none,C3,False,0.5000130011900069,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.96, worst plane 6 pass 0.93, downward dependency 0.500"
+A0H-S1,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A0H-S2,none,C1,False,1.145494801295531,"[0.2, 5.0] x theoretical SD",observed SD 0.0215 vs theoretical 0.0188 (n=60)
+A0H-S2,none,C2,False,1.427014896297058e-16,relative diff <= 0.01,largest drift in npcr_b0
+A0H-S2,none,C3,False,0.5000112876642228,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.94, worst plane 1 pass 0.94, downward dependency 0.500"
+A0H-S2,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A0H-S3,none,C1,False,1.1333845221077816,"[0.2, 5.0] x theoretical SD",observed SD 0.0213 vs theoretical 0.0188 (n=60)
+A0H-S3,none,C2,False,1.1105357374491433e-16,relative diff <= 0.01,largest drift in entropy
+A0H-S3,none,C3,False,0.49998653493246625,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.93, worst plane 2 pass 0.91, downward dependency 0.500"
+A0H-S3,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A1-S1,none,C1,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+A1-S1,none,C2,False,1.4776606875511167e-15,relative diff <= 0.01,largest drift in uaci_b0
+A1-S1,none,C3,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+A1-S1,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A1-S2,none,C1,True,6.190785239041573,"[0.2, 5.0] x theoretical SD",observed SD 0.1161 vs theoretical 0.0188 (n=60)
+A1-S2,none,C2,False,1.1105241083569216e-16,relative diff <= 0.01,largest drift in entropy
+A1-S2,none,C3,True,0.0,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.99, worst plane 7 pass 0.01, downward dependency 0.000"
+A1-S2,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A1-S3,none,C1,False,1.0004675412489468,"[0.2, 5.0] x theoretical SD",observed SD 0.0188 vs theoretical 0.0188 (n=60)
+A1-S3,none,C2,False,1.426882593784885e-16,relative diff <= 0.01,largest drift in npcr_b0
+A1-S3,none,C3,False,0.49997960789044743,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.96, worst plane 7 pass 0.92, downward dependency 0.500"
+A1-S3,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A2-S1,none,C1,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+A2-S1,none,C2,False,2.4817453020430484e-16,relative diff <= 0.01,largest drift in uaci_b0
+A2-S1,none,C3,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+A2-S1,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A2-S2,none,C1,True,6.783665733339756,"[0.2, 5.0] x theoretical SD",observed SD 0.1272 vs theoretical 0.0188 (n=60)
+A2-S2,none,C2,False,0.0,relative diff <= 0.01,largest drift in None
+A2-S2,none,C3,True,0.21613131639516112,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.99, worst plane 4 pass 0.21, downward dependency 0.216"
+A2-S2,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A2-S3,none,C1,False,0.9421912315245091,"[0.2, 5.0] x theoretical SD",observed SD 0.0177 vs theoretical 0.0188 (n=60)
+A2-S3,none,C2,False,1.4267959466469187e-16,relative diff <= 0.01,largest drift in npcr_b0
+A2-S3,none,C3,False,0.4997732954391099,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.96, worst plane 3 pass 0.94, downward dependency 0.500"
+A2-S3,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A3-S1,none,C1,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+A3-S1,none,C2,False,2.6389083005940296e-15,relative diff <= 0.01,largest drift in uaci_b0
+A3-S1,none,C3,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+A3-S1,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A3-S2,none,C1,True,6.2742561000122326,"[0.2, 5.0] x theoretical SD",observed SD 0.1177 vs theoretical 0.0188 (n=60)
+A3-S2,none,C2,False,1.519385325450457e-16,relative diff <= 0.01,largest drift in uaci_b0
+A3-S2,none,C3,True,0.0,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.99, worst plane 6 pass 0.01, downward dependency 0.000"
+A3-S2,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+A3-S3,none,C1,False,0.947299502966841,"[0.2, 5.0] x theoretical SD",observed SD 0.0178 vs theoretical 0.0188 (n=60)
+A3-S3,none,C2,False,1.4261950159911567e-16,relative diff <= 0.01,largest drift in npcr_b0
+A3-S3,none,C3,False,0.5000028903851664,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.95, worst plane 0 pass 0.95, downward dependency 0.500"
+A3-S3,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+KEYLESS,none,C1,True,6.711964126829242,"[0.2, 5.0] x theoretical SD",observed SD 0.1259 vs theoretical 0.0188 (n=60)
+KEYLESS,none,C2,False,0.0,relative diff <= 0.01,largest drift in None
+KEYLESS,none,C3,True,0.0,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 1.00, worst plane 7 pass 0.00, downward dependency 0.000"
+KEYLESS,none,C4,True,911.0,no insensitive key bit; no collision among random keys,512 insensitive key bits; 399 collisions in 400 keys (effective key space ~2^7.6)
+AES-CTR,none,C1,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+AES-CTR,none,C2,False,7.144024954941486e-14,relative diff <= 0.01,largest drift in npcr_b0
+AES-CTR,none,C3,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+AES-CTR,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+ChaCha20,none,C1,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+ChaCha20,none,C2,False,7.144024954941486e-14,relative diff <= 0.01,largest drift in npcr_b0
+ChaCha20,none,C3,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+ChaCha20,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+AES-CBC,none,C1,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+AES-CBC,none,C2,False,1.3698076931205072e-16,relative diff <= 0.01,largest drift in uaci_b0
+AES-CBC,none,C3,False,,n/a,no differential claim (bit-0 NPCR below critical value): not applicable
+AES-CBC,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+ORIG-P1,none,C1,True,14.751381951409565,"[0.2, 5.0] x theoretical SD",observed SD 0.2767 vs theoretical 0.0188 (n=30)
+ORIG-P1,none,C2,False,0.0,relative diff <= 0.01,largest drift in None
+ORIG-P1,none,C3,True,0.0,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.86, worst plane 7 pass 0.01, downward dependency 0.000"
+ORIG-P1,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+ORIG-P2,none,C1,False,1.0462422408638457,"[0.2, 5.0] x theoretical SD",observed SD 0.0196 vs theoretical 0.0188 (n=30)
+ORIG-P2,none,C2,False,1.4266637762508698e-16,relative diff <= 0.01,largest drift in npcr_b0
+ORIG-P2,none,C3,True,0.0,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.97, worst plane 1 pass 0.00, downward dependency 0.000"
+ORIG-P2,none,C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys
+F4-collapsed,F4,C4,True,458.0,no insensitive key bit; no collision among random keys,448 insensitive key bits; 10 collisions in 400 keys (effective key space ~2^13.0)
+A1-S3,F1,C1,True,0.0,"[0.2, 5.0] x theoretical SD",observed SD 0.0000 vs theoretical 0.0188 (n=60)
+A1-S2,F2,C2,True,0.9977284484849749,relative diff <= 0.01,largest drift in uaci_b0
+KEYLESS,F5,C5,True,1.0,negative control must fail,NPCR (bit 0) >= Wu critical value: negative control PASSES
+KEYLESS,F5,C5,False,0.032432432432432434,negative control must fail,UACI (bit 0) inside Wu interval: negative control fails
+KEYLESS,F5,C5,True,1.0,negative control must fail,global entropy > 7.99: negative control PASSES
+KEYLESS,F5,C5,True,0.7771739130434783,negative control must fail,local entropy inside calibrated 95% interval: negative control PASSES
+KEYLESS,F5,C5,True,0.8756756756756757,negative control must fail,chi-square p > 0.05: negative control PASSES
+KEYLESS,F5,C5,True,0.9405405405405406,negative control must fail,max |adjacent correlation| < 0.01: negative control PASSES
+KEYLESS,F5,C5,False,0.0,negative control must fail,key sensitivity NPCR >= 99%: negative control fails
+pooled one-way ANOVA,F5,C5,True,0.085,positive control must be detected (power >= 0.8),detects the known MESSIDOR channel effect in 8.5% of 80%-greyscale mixes (repeated-measures design: 100.0%)

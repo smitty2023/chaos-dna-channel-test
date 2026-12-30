@@ -1,0 +1,101 @@
+source,test,n_pass,proportion,prop_ok,uniformity_p,unif_ok
+A0-S3,Frequency (Monobit),99,0.99,True,0.8831713784241684,True
+A0-S3,Block Frequency,99,0.99,True,0.3190835021426139,True
+A0-S3,Runs,100,1.0,True,0.09657817385182604,True
+A0-S3,Longest Run of Ones,100,1.0,True,0.10879095519400779,True
+A0-S3,FFT (Spectral),100,1.0,True,0.5341462169096916,True
+A0-S3,Cumulative Sums (Forward),99,0.99,True,0.6371194071693984,True
+A0-S3,Cumulative Sums (Backward),99,0.99,True,0.8676916714977053,True
+A0-S3,Approximate Entropy,99,0.99,True,0.10252568021404776,True
+A0-S3,Serial (1),99,0.99,True,0.032922821737752954,True
+A0-S3,Serial (2),98,0.98,True,0.16260626219029953,True
+A1-S2,Frequency (Monobit),100,1.0,True,0.2492838939766491,True
+A1-S2,Block Frequency,96,0.96,True,0.7791877161648364,True
+A1-S2,Runs,99,0.99,True,0.6786857852960747,True
+A1-S2,Longest Run of Ones,100,1.0,True,0.16260626219029953,True
+A1-S2,FFT (Spectral),100,1.0,True,0.851382575356795,True
+A1-S2,Cumulative Sums (Forward),100,1.0,True,0.7399182920946538,True
+A1-S2,Cumulative Sums (Backward),100,1.0,True,0.06688158777412662,True
+A1-S2,Approximate Entropy,100,1.0,True,0.9834529512295069,True
+A1-S2,Serial (1),100,1.0,True,0.005762432449899988,True
+A1-S2,Serial (2),100,1.0,True,0.3190835021426139,True
+A1-S3,Frequency (Monobit),98,0.98,True,0.6371194071693984,True
+A1-S3,Block Frequency,100,1.0,True,0.6163052249833653,True
+A1-S3,Runs,99,0.99,True,0.3669177991127526,True
+A1-S3,Longest Run of Ones,98,0.98,True,0.7791877161648364,True
+A1-S3,FFT (Spectral),97,0.97,True,0.43727418891386693,True
+A1-S3,Cumulative Sums (Forward),97,0.97,True,0.12961959133276194,True
+A1-S3,Cumulative Sums (Backward),97,0.97,True,0.3838265173713837,True
+A1-S3,Approximate Entropy,98,0.98,True,0.16260626219029953,True
+A1-S3,Serial (1),98,0.98,True,0.7597562788720693,True
+A1-S3,Serial (2),100,1.0,True,0.41902116661019284,True
+AES-CTR,Frequency (Monobit),100,1.0,True,0.4559371952206618,True
+AES-CTR,Block Frequency,97,0.97,True,0.8513825753567951,True
+AES-CTR,Runs,98,0.98,True,0.8831713784241684,True
+AES-CTR,Longest Run of Ones,98,0.98,True,0.6786857852960748,True
+AES-CTR,FFT (Spectral),98,0.98,True,0.5749034238644555,True
+AES-CTR,Cumulative Sums (Forward),100,1.0,True,0.23680981521773165,True
+AES-CTR,Cumulative Sums (Backward),100,1.0,True,0.13728235312658452,True
+AES-CTR,Approximate Entropy,96,0.96,True,0.36691779911275274,True
+AES-CTR,Serial (1),100,1.0,True,0.6371194071693984,True
+AES-CTR,Serial (2),100,1.0,True,0.1916867408469657,True
+KEYLESS,Frequency (Monobit),98,0.98,True,0.8676916714977052,True
+KEYLESS,Block Frequency,60,0.6,False,2.139920552597612e-30,False
+KEYLESS,Runs,99,0.99,True,0.9978228627784524,True
+KEYLESS,Longest Run of Ones,99,0.99,True,0.6993125708664081,True
+KEYLESS,FFT (Spectral),95,0.95,False,0.3190835021426139,True
+KEYLESS,Cumulative Sums (Forward),97,0.97,True,0.5141236202310755,True
+KEYLESS,Cumulative Sums (Backward),97,0.97,True,0.4559371952206618,True
+KEYLESS,Approximate Entropy,98,0.98,True,0.11538658258886124,True
+KEYLESS,Serial (1),92,0.92,False,0.0008831566647346563,True
+KEYLESS,Serial (2),91,0.91,False,0.0007003336069781522,True
+ORIG-P2,Frequency (Monobit),100,1.0,True,0.30412581641191044,True
+ORIG-P2,Block Frequency,99,0.99,True,0.014549902304087554,True
+ORIG-P2,Runs,98,0.98,True,0.5955485072842059,True
+ORIG-P2,Longest Run of Ones,97,0.97,True,0.8831713784241684,True
+ORIG-P2,FFT (Spectral),97,0.97,True,0.5341462169096916,True
+ORIG-P2,Cumulative Sums (Forward),100,1.0,True,0.7981390623953614,True
+ORIG-P2,Cumulative Sums (Backward),100,1.0,True,0.9114125268316792,True
+ORIG-P2,Approximate Entropy,99,0.99,True,0.12961959133276194,True
+ORIG-P2,Serial (1),99,0.99,True,0.6786857852960748,True
+ORIG-P2,Serial (2),99,0.99,True,0.43727418891386693,True
+PLAINTEXT,Frequency (Monobit),2,0.02,False,1.7222708924703165e-179,False
+PLAINTEXT,Block Frequency,0,0.0,False,6.186801032394592e-188,False
+PLAINTEXT,Runs,0,0.0,False,6.186801032394592e-188,False
+PLAINTEXT,Longest Run of Ones,0,0.0,False,6.186801032394592e-188,False
+PLAINTEXT,FFT (Spectral),0,0.0,False,6.186801032394592e-188,False
+PLAINTEXT,Cumulative Sums (Forward),0,0.0,False,6.186801032394592e-188,False
+PLAINTEXT,Cumulative Sums (Backward),0,0.0,False,6.186801032394592e-188,False
+PLAINTEXT,Approximate Entropy,0,0.0,False,6.186801032394592e-188,False
+PLAINTEXT,Serial (1),0,0.0,False,6.186801032394592e-188,False
+PLAINTEXT,Serial (2),0,0.0,False,6.186801032394592e-188,False
+logistic-int256,Frequency (Monobit),0,0.0,False,6.186801032394592e-188,False
+logistic-int256,Block Frequency,0,0.0,False,6.186801032394592e-188,False
+logistic-int256,Runs,0,0.0,False,6.186801032394592e-188,False
+logistic-int256,Longest Run of Ones,0,0.0,False,6.186801032394592e-188,False
+logistic-int256,FFT (Spectral),0,0.0,False,6.186801032394592e-188,False
+logistic-int256,Cumulative Sums (Forward),0,0.0,False,6.186801032394592e-188,False
+logistic-int256,Cumulative Sums (Backward),0,0.0,False,6.186801032394592e-188,False
+logistic-int256,Approximate Entropy,0,0.0,False,6.186801032394592e-188,False
+logistic-int256,Serial (1),0,0.0,False,6.186801032394592e-188,False
+logistic-int256,Serial (2),0,0.0,False,6.186801032394592e-188,False
+logistic-lowbits,Frequency (Monobit),99,0.99,True,0.4749856866480098,True
+logistic-lowbits,Block Frequency,98,0.98,True,0.4749856866480098,True
+logistic-lowbits,Runs,100,1.0,True,0.9114125268316792,True
+logistic-lowbits,Longest Run of Ones,100,1.0,True,0.9114125268316792,True
+logistic-lowbits,FFT (Spectral),100,1.0,True,0.04567457441182017,True
+logistic-lowbits,Cumulative Sums (Forward),99,0.99,True,0.9357164109139733,True
+logistic-lowbits,Cumulative Sums (Backward),98,0.98,True,0.8676916714977052,True
+logistic-lowbits,Approximate Entropy,99,0.99,True,0.06688158777412662,True
+logistic-lowbits,Serial (1),99,0.99,True,0.8513825753567951,True
+logistic-lowbits,Serial (2),99,0.99,True,0.4749856866480098,True
+urandom,Frequency (Monobit),99,0.99,True,0.6786857852960748,True
+urandom,Block Frequency,100,1.0,True,0.10879095519400779,True
+urandom,Runs,99,0.99,True,0.040108279765939545,True
+urandom,Longest Run of Ones,100,1.0,True,0.3504852123233616,True
+urandom,FFT (Spectral),96,0.96,True,0.16260626219029933,True
+urandom,Cumulative Sums (Forward),99,0.99,True,0.6786857852960748,True
+urandom,Cumulative Sums (Backward),98,0.98,True,0.4749856866480098,True
+urandom,Approximate Entropy,100,1.0,True,0.5955485072842059,True
+urandom,Serial (1),100,1.0,True,0.8513825753567951,True
+urandom,Serial (2),100,1.0,True,0.6579333062136289,True

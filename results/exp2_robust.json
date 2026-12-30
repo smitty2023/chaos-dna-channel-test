@@ -1,0 +1,1268 @@
+{
+ "mixed": [
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "levels": "all",
+   "lr": 2545.5248177412695,
+   "df": 4,
+   "p": 0.0
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "levels": "pure",
+   "lr": 0.44748431542848266,
+   "df": 2,
+   "p": 0.7995212581832281
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "levels": "all",
+   "lr": 2550.342763123387,
+   "df": 4,
+   "p": 0.0
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "levels": "pure",
+   "lr": 0.44748431542848266,
+   "df": 2,
+   "p": 0.7995212581832281
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "levels": "all",
+   "lr": 5210.608494039249,
+   "df": 4,
+   "p": 0.0
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "levels": "pure",
+   "lr": 0.4474843154271184,
+   "df": 2,
+   "p": 0.7995212581837735
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "levels": "all",
+   "lr": 2.921265048371424,
+   "df": 4,
+   "p": 0.5710867904224433
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "levels": "pure",
+   "lr": 1.3203674433789274,
+   "df": 2,
+   "p": 0.5167563864136027
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "levels": "all",
+   "lr": 398.6551453687862,
+   "df": 4,
+   "p": 5.430950204380763e-85
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "levels": "pure",
+   "lr": 1.3185862185709993,
+   "df": 2,
+   "p": 0.517216821065142
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "levels": "all",
+   "lr": 1.1996035563024634,
+   "df": 4,
+   "p": 0.8781638853109536
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "levels": "pure",
+   "lr": 0.4449738006687767,
+   "df": 2,
+   "p": 0.8005254932978193
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "levels": "all",
+   "lr": 1.5266700178399333,
+   "df": 4,
+   "p": 0.821906940438538
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "levels": "pure",
+   "lr": 1.0819671433446274,
+   "df": 2,
+   "p": 0.5821753594876566
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "levels": "all",
+   "lr": 5.1136206004848646,
+   "df": 4,
+   "p": 0.2758367317063895
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "levels": "pure",
+   "lr": 0.4507909289109193,
+   "df": 2,
+   "p": 0.7982004964103478
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "levels": "all",
+   "lr": 6.796123948554396,
+   "df": 4,
+   "p": 0.14706244436903976
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "levels": "pure",
+   "lr": 0.9753743107075934,
+   "df": 2,
+   "p": 0.6140449436702723
+  }
+ ],
+ "friedman": [
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "levels": "all",
+   "n": 185,
+   "chi2": 370.4345945945947,
+   "p": 6.779065808446716e-79
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "levels": "pure",
+   "n": 185,
+   "chi2": 0.07567567567593869,
+   "p": 0.9628690691618161
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "levels": "all",
+   "n": 185,
+   "chi2": 370.63351351351366,
+   "p": 6.140546890785244e-79
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "levels": "pure",
+   "n": 185,
+   "chi2": 0.07567567567593869,
+   "p": 0.9628690691618161
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "levels": "all",
+   "n": 185,
+   "chi2": 370.4345945945947,
+   "p": 6.779065808446716e-79
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "levels": "pure",
+   "n": 185,
+   "chi2": 0.07567567567593869,
+   "p": 0.9628690691618161
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "levels": "all",
+   "n": 185,
+   "chi2": 317.5584415584418,
+   "p": 1.764334284977763e-67
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "levels": "pure",
+   "n": 185,
+   "chi2": 0.16553595658106343,
+   "p": 0.9205647134416557
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "levels": "all",
+   "n": 185,
+   "chi2": 395.01837837837866,
+   "p": 3.316115323325613e-84
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "levels": "pure",
+   "n": 185,
+   "chi2": 0.5297297297297519,
+   "p": 0.7673096334610567
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "levels": "all",
+   "n": 185,
+   "chi2": 7.878918918918771,
+   "p": 0.09611560863755036
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "levels": "pure",
+   "n": 185,
+   "chi2": 0.2054054054055996,
+   "p": 0.9023952132639693
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "levels": "all",
+   "n": 185,
+   "chi2": 3.2513661202186164,
+   "p": 0.5166746095459531
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "levels": "pure",
+   "n": 185,
+   "chi2": 0.944903581267373,
+   "p": 0.6234717705719557
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "levels": "all",
+   "n": 185,
+   "chi2": 7.472732255412612,
+   "p": 0.11291771337673441
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "levels": "pure",
+   "n": 185,
+   "chi2": 0.11878453038687098,
+   "p": 0.9423370506225404
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "levels": "all",
+   "n": 185,
+   "chi2": 8.618378378378566,
+   "p": 0.0713791077739693
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "levels": "pure",
+   "n": 185,
+   "chi2": 2.0432432432435235,
+   "p": 0.3600106654856657
+  }
+ ],
+ "tost_sensitivity": [
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A0H",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A0H",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A0H",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A1",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.6599561522018809,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A1",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.650734219603988,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A1",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 0.6320235805170977,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A2",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.7739584419698038,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A2",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.7663669972336451,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A2",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 0.750765127692512,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A3",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.7300005961654797,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A3",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.7220020882775663,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_b0",
+   "adaptation": "A3",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 0.7056636681924093,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A0H",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A0H",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A0H",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A1",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.6599561522018809,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A1",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.650734219603988,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A1",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 0.6320235805170977,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A2",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.8208274316235074,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A2",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.8141029957921123,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A2",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 0.8001882736391375,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A3",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.7300005961654797,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A3",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.7220020882775663,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "npcr_min",
+   "adaptation": "A3",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 0.7056636681924093,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A0H",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A0H",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A0H",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A1",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 3.099011993168373e-26,
+   "equivalent": true
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A1",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 9.43247072876945e-62,
+   "equivalent": true
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A1",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 1.967798341823547e-110,
+   "equivalent": true
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A2",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 0.9665625467836202,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A2",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 0.9277230641403736,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A2",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 0.7603745530645598,
+   "equivalent": false
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A3",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 3.899233858721932e-24,
+   "equivalent": true
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A3",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 1.0967605084930315e-58,
+   "equivalent": true
+  },
+  {
+   "structure": "S1",
+   "metric": "uaci_b0",
+   "adaptation": "A3",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 4.714464077040444e-107,
+   "equivalent": true
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A0H",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A0H",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A0H",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A1",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.8029032873634859,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A1",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.7665271855829807,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A1",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 0.6836882049347388,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A2",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.07956040741974191,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A2",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.0002671454205866217,
+   "equivalent": true
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A2",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 3.0524820975863037e-13,
+   "equivalent": true
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A3",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.8263731714578694,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A3",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.813979773191283,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_b0",
+   "adaptation": "A3",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 0.7875839345128491,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A0H",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A0H",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A0H",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 1.0,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A1",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.8739314491487409,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A1",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.8721401690857381,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A1",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 0.8685043009356498,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A2",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.9999999999999777,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A2",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.9999999999999766,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A2",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 0.999999999999974,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A3",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 0.6332639199482835,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A3",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 0.6301784173712865,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "npcr_min",
+   "adaptation": "A3",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 0.62398218058729,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A0H",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 0.7532824909849263,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A0H",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 0.7288236652263264,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A0H",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 0.6765181581266073,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A1",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 0.7341787804423465,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A1",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 0.7149800197198127,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A1",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 0.6747011047760196,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A2",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 0.5314565629530668,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A2",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 0.5098405424429775,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A2",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 0.4665851388956382,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A3",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 0.5525939621841887,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A3",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 0.5312823535200792,
+   "equivalent": false
+  },
+  {
+   "structure": "S2",
+   "metric": "uaci_b0",
+   "adaptation": "A3",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 0.4884488568606388,
+   "equivalent": false
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A0H",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 1.896660119852677e-20,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A0H",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 5.511395058120301e-53,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A0H",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 1.2950559872948591e-100,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A1",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 8.0040140201502e-25,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A1",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 3.6415664010625785e-59,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A1",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 3.3146779362039264e-107,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A2",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 8.044041574446917e-24,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A2",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 4.3669544016039954e-58,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A2",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 2.7099893310238685e-106,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A3",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 1.9015420443959184e-22,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A3",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 1.0840485970459297e-56,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_b0",
+   "adaptation": "A3",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 3.232585169966259e-105,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A0H",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 3.62008030976522e-41,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A0H",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 3.1406377039032237e-86,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A0H",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 2.4451537119072028e-139,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A1",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 2.122516472000868e-46,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A1",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 1.2204793385566471e-91,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A1",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 2.4027138231024323e-144,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A2",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 9.501728781778108e-41,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A2",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 3.8820479461037125e-84,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A2",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 3.1061339215575777e-136,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A3",
+   "margin_factor": 0.5,
+   "margin": 0.025,
+   "p": 3.2919689796170006e-43,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A3",
+   "margin_factor": 1.0,
+   "margin": 0.05,
+   "p": 2.558258804955048e-86,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "npcr_min",
+   "adaptation": "A3",
+   "margin_factor": 2.0,
+   "margin": 0.1,
+   "p": 5.614612348413589e-138,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A0H",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 2.5237756190309086e-05,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A0H",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 6.595905781301949e-19,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A0H",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 1.417437574104562e-51,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A1",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 3.0413527447360874e-09,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A1",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 5.786555412082163e-26,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A1",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 2.2802345440531988e-60,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A2",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 0.0001282393114102664,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A2",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 1.1234752998212197e-17,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A2",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 2.5988954496276927e-50,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A3",
+   "margin_factor": 0.5,
+   "margin": 0.05,
+   "p": 5.860203832060539e-07,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A3",
+   "margin_factor": 1.0,
+   "margin": 0.1,
+   "p": 6.13249535053945e-22,
+   "equivalent": true
+  },
+  {
+   "structure": "S3",
+   "metric": "uaci_b0",
+   "adaptation": "A3",
+   "margin_factor": 2.0,
+   "margin": 0.2,
+   "p": 2.5034916421594817e-55,
+   "equivalent": true
+  }
+ ]
+}

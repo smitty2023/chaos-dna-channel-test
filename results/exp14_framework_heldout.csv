@@ -1,0 +1,57 @@
+check,flag,statistic,threshold,detail,pipeline,group
+C1,True,6.056810539647804,"[0.2, 5.0] x theoretical SD",observed SD 0.1136 vs theoretical 0.0188 (n=40),Dst-S2,held-out cipher
+C3,True,0.0,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 1.00, worst plane 7 pass 0.00, downward dependency 0.000",Dst-S2,held-out cipher
+C2,False,0.0,relative diff <= 0.01,largest drift in None,Dst-S2,held-out cipher
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,Dst-S2,held-out cipher
+C1,True,5.919357512728793,"[0.2, 5.0] x theoretical SD",observed SD 0.1110 vs theoretical 0.0188 (n=40),Ddyn-S2,held-out cipher
+C3,True,0.0,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 1.00, worst plane 7 pass 0.00, downward dependency 0.000",Ddyn-S2,held-out cipher
+C2,False,0.0,relative diff <= 0.01,largest drift in None,Ddyn-S2,held-out cipher
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,Ddyn-S2,held-out cipher
+C1,True,11.93959085427242,"[0.2, 5.0] x theoretical SD",observed SD 0.2240 vs theoretical 0.0188 (n=40),Dmix-S2,held-out cipher
+C3,True,0.039048258463541666,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.70, worst plane 7 pass 0.00, downward dependency 0.039",Dmix-S2,held-out cipher
+C2,False,0.0,relative diff <= 0.01,largest drift in None,Dmix-S2,held-out cipher
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,Dmix-S2,held-out cipher
+C1,True,5.784441246550399,"[0.2, 5.0] x theoretical SD",observed SD 0.1085 vs theoretical 0.0188 (n=40),Dadd-S2,held-out cipher
+C3,True,0.016596274401145007,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 1.00, worst plane 6 pass 0.00, downward dependency 0.017",Dadd-S2,held-out cipher
+C2,False,0.0,relative diff <= 0.01,largest drift in None,Dadd-S2,held-out cipher
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,Dadd-S2,held-out cipher
+C1,True,5.97084388239808,"[0.2, 5.0] x theoretical SD",observed SD 0.1120 vs theoretical 0.0188 (n=40),Dchn-S2,held-out cipher
+C3,True,0.07242391273458168,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 1.00, worst plane 7 pass 0.03, downward dependency 0.072",Dchn-S2,held-out cipher
+C2,False,0.0,relative diff <= 0.01,largest drift in None,Dchn-S2,held-out cipher
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,Dchn-S2,held-out cipher
+C1,False,0.8121005418638384,"[0.2, 5.0] x theoretical SD",observed SD 0.0152 vs theoretical 0.0188 (n=40),Ddyn-S3,held-out cipher
+C3,True,0.5000041174510168,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 1.00, worst plane 6 pass 0.88, downward dependency 0.500",Ddyn-S3,held-out cipher
+C2,False,0.0,relative diff <= 0.01,largest drift in None,Ddyn-S3,held-out cipher
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,Ddyn-S3,held-out cipher
+C1,False,0.8422983499038591,"[0.2, 5.0] x theoretical SD",observed SD 0.0158 vs theoretical 0.0188 (n=40),Dadd-S3,held-out cipher
+C3,False,0.4999915632621322,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.97, worst plane 2 pass 0.95, downward dependency 0.500",Dadd-S3,held-out cipher
+C2,False,0.0,relative diff <= 0.01,largest drift in None,Dadd-S3,held-out cipher
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,Dadd-S3,held-out cipher
+C1,True,11.90070207455143,"[0.2, 5.0] x theoretical SD",observed SD 0.2232 vs theoretical 0.0188 (n=40),A1-S3+F7,new fault
+C3,True,0.0,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.72, worst plane 4 pass 0.00, downward dependency 0.000",A1-S3+F7,new fault
+C2,False,0.0,relative diff <= 0.01,largest drift in None,A1-S3+F7,new fault
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,A1-S3+F7,new fault
+C1,False,,n/a,no differential claim,A1-S3+F8,new fault
+C3,False,,n/a,no differential claim,A1-S3+F8,new fault
+C2,False,0.0,relative diff <= 0.01,largest drift in None,A1-S3+F8,new fault
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,A1-S3+F8,new fault
+C1,False,0.8054855410129292,"[0.2, 5.0] x theoretical SD",observed SD 0.0151 vs theoretical 0.0188 (n=40),A1-S3+F9,new fault
+C3,False,0.4990789504278274,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 1.00, worst plane 2 pass 0.93, downward dependency 0.499",A1-S3+F9,new fault
+C2,False,0.0,relative diff <= 0.01,largest drift in None,A1-S3+F9,new fault
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,A1-S3+F9,new fault
+C1,True,6.056524369651344,"[0.2, 5.0] x theoretical SD",observed SD 0.1136 vs theoretical 0.0188 (n=40),A1-S2+F10,new fault
+C3,True,0.0,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 1.00, worst plane 7 pass 0.00, downward dependency 0.000",A1-S2+F10,new fault
+C2,False,0.0,relative diff <= 0.01,largest drift in None,A1-S2+F10,new fault
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,A1-S2+F10,new fault
+C1,False,0.9562509892366159,"[0.2, 5.0] x theoretical SD",observed SD 0.0179 vs theoretical 0.0188 (n=40),A1-S3,clean reference
+C3,False,0.4999911272967303,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.93, worst plane 4 pass 0.85, downward dependency 0.500",A1-S3,clean reference
+C2,False,0.0,relative diff <= 0.01,largest drift in None,A1-S3,clean reference
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,A1-S3,clean reference
+C1,True,32.236051862491045,"[0.2, 5.0] x theoretical SD",observed SD 0.6047 vs theoretical 0.0188 (n=40),A1-S2,clean reference
+C3,True,0.0,every plane pass rate within 0.10 of bit 0; downward bit dependency >= 0.4,"bit-0 pass 0.97, worst plane 5 pass 0.00, downward dependency 0.000",A1-S2,clean reference
+C2,False,0.0,relative diff <= 0.01,largest drift in None,A1-S2,clean reference
+C4,False,0.0,no insensitive key bit; no collision among random keys,0 insensitive key bits; 0 collisions in 400 keys,A1-S2,clean reference
+C4b,True,-0.5089261317472834,Lyapunov exponent > 0,logistic r = 3.960317,A0-S1+F6 (key 0),new fault
+C4b,True,0.015,no sampled key with Lyapunov exponent <= 0,6 of 400 random keys select a periodic parameter (min exponent -0.447),A0 chaotic layer,C4b screen
+C4b,True,0.0525,no sampled key with Lyapunov exponent <= 0,21 of 400 random keys select a periodic parameter (min exponent -0.773),A1 chaotic layer,C4b screen
+C4b,True,0.065,no sampled key with Lyapunov exponent <= 0,26 of 400 random keys select a periodic parameter (min exponent -0.749),A3 chaotic layer,C4b screen

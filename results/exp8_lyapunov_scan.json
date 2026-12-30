@@ -1,0 +1,14 @@
+{
+ "logistic": {
+  "share_lyap_le0": 0.02513,
+  "share_lyap_lt0.1": 0.03046
+ },
+ "sine": {
+  "share_lyap_le0": 0.02648,
+  "share_lyap_lt0.1": 0.03169
+ },
+ "tent": {
+  "share_lyap_le0": 0.0,
+  "share_lyap_lt0.1": 0.0
+ }
+}

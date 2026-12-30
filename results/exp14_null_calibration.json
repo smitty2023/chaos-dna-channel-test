@@ -1,0 +1,26 @@
+{
+ "n185": {
+  "n_images": 185,
+  "nbytes": 110592,
+  "reps": 20000,
+  "c1_false_alarm": 0.0,
+  "c1_ratio_q001": 0.8405356944774222,
+  "c1_ratio_q999": 1.1667882565826744,
+  "c3_plane_false_alarm": 0.0001,
+  "c3_T_ideal_sd": 2.0890232253120204e-05,
+  "c3_T_margin_sd": 4786.926195378408,
+  "c4_familywise": 0.05
+ },
+ "n60": {
+  "n_images": 60,
+  "nbytes": 110592,
+  "reps": 20000,
+  "c1_false_alarm": 0.0,
+  "c1_ratio_q001": 0.7336324909444448,
+  "c1_ratio_q999": 1.2930159558647905,
+  "c3_plane_false_alarm": 0.0249,
+  "c3_T_ideal_sd": 3.6682042305925194e-05,
+  "c3_T_margin_sd": 2726.1295640523035,
+  "c4_familywise": 0.05
+ }
+}
